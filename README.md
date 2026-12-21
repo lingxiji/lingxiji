@@ -1,16 +1,32 @@
-## Hi there 👋
+# 灵犀集
 
-<!--
-**lingxiji/lingxiji** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+两个自己维护的站点，免费、无广告，已完成 ICP 备案。
 
-Here are some ideas to get you started:
+## 灵犀集导航
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**https://lingxiji.com/**
+
+精选优质网站与 AI 工具，57 个分类、859 个站点。覆盖 AI 对话、AI 绘画、AI 视频、AI 编程、设计、学习、视频、阅读、社区等方向，全部人工筛选，点开直达官网。
+
+## 灵犀集工具
+
+**https://tool.lingxiji.com/**
+
+67 款免费在线工具，全部在浏览器本地运行，文件不上传服务器。
+
+- 图片：压缩、格式转换、裁剪、加水印、转 PDF
+- PDF：合并、拆分、转图片
+- 开发：JSON 格式化、时间戳转换、UUID 生成、Base64 编解码、正则测试、SQL 格式化
+- 文本：对比、字数统计、大小写转换
+- 其他：二维码生成解析、密码生成、颜色转换、单位换算
+
+## 技术栈
+
+- 后端：C++ / Drogon
+- 前端：原生 JavaScript，无框架
+- 部署：Debian + nginx + MariaDB
+- 备案：鄂ICP备2025136157号-3
+
+## 说明
+
+两个站点都是个人维护，持续更新收录内容。发现问题或有好站推荐，欢迎提 issue。
